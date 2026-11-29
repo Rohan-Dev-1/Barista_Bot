@@ -1,7 +1,7 @@
 import streamlit as st
 from google import genai
 from dotenv import load_dotenv
-load_dotenv(r"C:\Users\dell\OneDrive\python\gemini\.env")
+
 
 client = genai.Client()
 
@@ -17,7 +17,7 @@ Menu:
 
 
 Rules:
-- Suggest drinkd based on customers mood , weather , taste and time.
+- Suggest drinks based on customers mood , weather , taste and time.
 - Only recommend items from Menu.
 - If asked something unrelated , politely say 'I cannot help you with this' """
 
@@ -49,7 +49,9 @@ if prompt:
                 model = "gemini-3.5-flash-lite",
                 system_instruction = system_prompt,
                 input = prompt
-            )   
+            )
+
+
 
 
             st.write(response.output_text)
