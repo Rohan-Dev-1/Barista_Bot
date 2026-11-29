@@ -1,8 +1,6 @@
 import streamlit as st
 from google import genai
 from dotenv import load_dotenv
-load_dotenv(r"C:\Users\dell\OneDrive\python\gemini\.env")
-
 
 client = genai.Client()
 
@@ -34,6 +32,8 @@ st.sidebar.write("Espresso - Rs.180")
 st.sidebar.write("Cappuccino - Rs.200")
 st.sidebar.write("Latte - Rs.250")
 st.sidebar.write("Cold Brew - Rs.270")
+st.sidebar.write("- Add-ons\n: croissant Rs.120\n , Brownie  Rs.150\n , Bagel Rs.130")
+
 st.divider()
 
 prompt = st.chat_input("How Can I Help You..")
